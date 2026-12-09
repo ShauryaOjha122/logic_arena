@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101426">
+  <title>Logic Arena | Reasoning Practice</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">LA</span><span>LOGIC <b>ARENA</b><small>REASONING PRACTICE HUB</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="index.html">Home</a>
+      <a href="series.html">Number Series</a>
+      <a href="analogy.html">Analogies</a>
+      <a href="coding.html">Coding-Decoding</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+    <button class="theme-toggle" id="themeBtn" type="button">☾ <span>Dark mode</span></button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> TRAIN YOUR BRAIN</span>
+        <h1>Think sharper.<br><span class="gradient-text">Solve smarter.</span></h1>
+        <p>Build your logical reasoning skills with focused practice, instant feedback and a quick challenge to test your progress.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="series.html">Start practising <span>→</span></a>
+          <a class="btn btn-ghost" href="quiz.html">Take a quick quiz</a>
+        </div>
+        <div class="hero-meta"><span>✦ 4 practice zones</span><span>✦ Instant feedback</span><span>✦ Student-friendly</span></div>
+      </div>
+      <div class="hero-art" aria-label="Logic Arena abstract brain puzzle illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="brain-card"><div class="brain-icon">✧</div><strong>THINK</strong><span>· CONNECT · SOLVE ·</span><div class="mini-grid"><i>2</i><i>4</i><i>8</i><i>?</i></div></div>
+        <span class="float-chip chip-a">+ LOGIC</span><span class="float-chip chip-b">01 / 04</span>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading"><div><span class="eyebrow">CHOOSE YOUR CHALLENGE</span><h2>Explore practice zones</h2></div><p>Pick a topic and improve one step at a time.</p></div>
+      <div class="zone-grid">
+        <a class="zone-card" href="series.html"><span class="zone-icon violet">∑</span><span class="zone-number">01</span><h3>Number Series</h3><p>Discover patterns and find the missing number.</p><span class="card-link">Practise now →</span></a>
+        <a class="zone-card" href="analogy.html"><span class="zone-icon blue">⇄</span><span class="zone-number">02</span><h3>Analogies</h3><p>Connect words through meaningful relationships.</p><span class="card-link">Practise now →</span></a>
+        <a class="zone-card" href="coding.html"><span class="zone-icon orange">⌘</span><span class="zone-number">03</span><h3>Coding-Decoding</h3><p>Encode and decode words with a letter shift.</p><span class="card-link">Practise now →</span></a>
+        <a class="zone-card" href="quiz.html"><span class="zone-icon green">✓</span><span class="zone-number">04</span><h3>Quick Quiz</h3><p>Challenge yourself with six mixed questions.</p><span class="card-link">Take the quiz →</span></a>
+      </div>
+    </section>
+
+    <section class="welcome-grid">
+      <div class="panel welcome-panel"><span class="eyebrow">YOUR LEARNING SPACE</span><h2>Small practice.<br>Big progress.</h2><p>Try a topic, check your answers and use the quiz to see how much you have learned.</p><a class="text-link" href="quiz.html">Test your skills <span>→</span></a></div>
+      <div class="panel register-panel"><span class="eyebrow">STUDENT REGISTRATION</span><h2>Welcome to the Arena</h2><p class="muted">Register your details to personalise your practice session on this device.</p>
+        <form id="regForm" class="register-form" novalidate>
+          <label>Full name<input id="name" type="text" placeholder="Enter your full name" autocomplete="name"></label>
+          <label>Email address<input id="email" type="email" placeholder="name@example.com" autocomplete="email"></label>
+          <label>Enrollment number<input id="roll" type="text" placeholder="e.g. BTTC26O1122"></label>
+          <button class="btn btn-primary" type="submit">Register <span>→</span></button>
+          <p id="regMsg" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>LOGIC ARENA</span><span>Web Technology Lab (34261107) · MITS Gwalior</span><span>Built for curious minds ✦</span></footer>
+</body>
+</html>
